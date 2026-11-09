@@ -39,3 +39,13 @@ So:
 
 - Use `const` on parameters to say “I won’t change this argument”.
 - Use `const` on the member function to say “I won’t change the object’s state”.
+
+# assert: how is it different from exceptions?
+
+- Slows down performance, might help catch sneaky bugs
+- Removed in release builds
+- Signals a broken logic or program deficiency far beyond throwing or catching an exception
+- Using asserts is basically saying "Why bother catching errors you can't handle?"
+- Used to catch errors during development or not at all
+- Assertions are mainly used to check logically impossible situations.
+- In C/C++, we can completely remove assertions at compile time using the preprocessor NDEBUG. 
