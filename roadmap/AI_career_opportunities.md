@@ -7,4 +7,4 @@ Give them the goal/all the context. That orchestration is going to be a huge job
 **Product skills**: Decide what to build, pitch why it matters, align agents/humans towards the goal. That keeps on being on an important job.
 
 
-Source: https://www.youtube.com/watch?v=CkA1zF6QB-s
+_Source:_ https://www.youtube.com/watch?v=CkA1zF6QB-s
