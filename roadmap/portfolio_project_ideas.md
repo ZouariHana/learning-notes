@@ -18,11 +18,11 @@ Technologies: Python or C++, Docker, Kubernetes, GitLab CI/CD, AWS/Azure.
 
 # Questions: - How can I do all of this at the same time? Especially if I have other preoccupations?
 
--  Be aware: You know you want to constantly track what the market needs and what will be most relevant in 5 years. You want to always have that awareness of the market and the industry
--  Be intentional: Choose what you want to focus on(major) and what other surrounding area you want to have an idea about(minor).
--  Be strategic: Create a learning plan(portfolio project, open-source contributions etc..). Choose a personal (end-to-end) portfolio project you are excited about building.
--  Be consistent: Choose how much time you are willing to allocate for this pursuit and stick to it.
-  
+-  **Be aware:** You know you want to constantly track what the market needs and what will be most relevant in 5 years. You want to always have that awareness of the market and the industry
+-  **Be intentional:** Choose what you want to focus on(major) and what other surrounding area you want to have an idea about(minor).
+-  **Be strategic:** Create a learning plan(portfolio project, open-source contributions etc..). Choose a personal (end-to-end) portfolio project you are excited about building.
+-  **Be consistent:** Choose how much time you are willing to allocate for this pursuit and stick to it.
+- **Optimize for employability:** Every project should demonstrate skills that employers actually need. Don't build projects just to add technologies to your CV.
 - Is it advise-worthy to work on projects from different domains that dont have much to do with each other? That is a dispersion of your effort, or not?
   - Learn things as you need them. Do not pick randomly.
 - Do these projects not require having the right material? Some server? Some premium subscriptions? Access to a big database? How can I find these resources to build my own projects?
